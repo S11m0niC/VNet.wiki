@@ -17,4 +17,5 @@ Welcome to the VNet documentation!
     * [Video](https://github.com/S11m0niC/VNet/wiki/Video)
     * [Variable](https://github.com/S11m0niC/VNet/wiki/Variable)
     * [Choice](https://github.com/S11m0niC/VNet/wiki/Choice)
+* [Main Menu](https://github.com/S11m0niC/VNet/wiki/Main-Menu)
 * [Saving and loading](https://github.com/S11m0niC/VNet/wiki/Saving-And-Loading)
