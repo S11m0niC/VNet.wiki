@@ -27,18 +27,20 @@ Used to create a label in the script.
 
 
 ## Character
-Used to create a new character.
+Used to create a new character or edit the abbreviation of an existing character.
 
 **Structure:**
 
-`character <name> <mood name> <path>`
+`character <name> <mood name> <path>` - Create new character.
+
+`character <name> abbreviation <abbreviation>` - Edit the abbreviation of a character.
 
 **Parameters**
 
 * **name** - _required_. The name of the character.
 * **mood name** - _optional_. The name of the character mood the following image represents. If left blank, the image will represent the 'default' mood.
 * **path** - _optional_. The path to the image of the character in the desired mood. If left blank, no moods/images will be created.
-
+* **abbreviation** - _required_. The abbreviation to add to the character.
 
 ## Color
 Used to specify the color of a character. The color is used when the character speaks, for the character's name and/or the border around the character's text. The color is specified in RGB format.
