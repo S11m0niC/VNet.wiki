@@ -13,3 +13,5 @@ The supported image formats for backgrounds are:
 * **BMP**
 * **GIF**
 * **TIFF**
+
+Check out the [image](https://github.com/S11m0niC/VNet/wiki/Setup-Commands#image) and [show](https://github.com/S11m0niC/VNet/wiki/Game-Commands#show) commands for more information.
