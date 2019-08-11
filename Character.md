@@ -3,6 +3,7 @@ Characters are the visual representation of the actual characters in your game. 
 * **Name** - The name of the character. Is shown when the character speaks.
 * **Mood list** - A list of the character's moods.
 * **Color** - The color of the character. Used to represent the character speaking in the user interface.
+* **Abbreviation** - The abbreviation for a character. You can use the abbreviation instead of the full name when writing text lines for the character.
 
 A mood is a subdivision of a character and allows you to have multiple images for a single character. A mood consists of:
 
