@@ -11,4 +11,12 @@ A mood is a subdivision of a character and allows you to have multiple images fo
 
 You can add as many moods to a character as you like.
 
+The supported image formats for characters are:
+
+* **PNG**
+* **JPEG**
+* **BMP**
+* **GIF**
+* **TIFF**
+
 Check out the [character](https://github.com/S11m0niC/VNet/wiki/Setup-Commands#character), [image](https://github.com/S11m0niC/VNet/wiki/Setup-Commands#image) and [show](https://github.com/S11m0niC/VNet/wiki/Game-Commands#show) commands for more information.
