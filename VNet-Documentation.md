@@ -15,5 +15,6 @@ Welcome to the VNet documentation!
     * [Background](https://github.com/S11m0niC/VNet/wiki/Background)
     * [Sound and Music](https://github.com/S11m0niC/VNet/wiki/Sound-and-Music)
     * [Video](https://github.com/S11m0niC/VNet/wiki/Video)
+    * [Variable](https://github.com/S11m0niC/VNet/wiki/Variable)
     * [Choice](https://github.com/S11m0niC/VNet/wiki/Choice)
 * [Saving and loading](https://github.com/S11m0niC/VNet/wiki/Saving-And-Loading)
