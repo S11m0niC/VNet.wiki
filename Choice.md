@@ -13,4 +13,4 @@ An option consists of:
 
 The destination label could be just a few lines of dialogue followed by a redirect back to the main story, or changes to certain variables, whole extra scenes, separate branches or even separate endings.
 
-For more information on using choices and branching, refer to the [choice](https://github.com/S11m0niC/VNet/wiki/Setup-Commands#choice) command and https://github.com/S11m0niC/VNet/wiki/Label/[jump](https://github.com/S11m0niC/VNet/wiki/Game-Commands#jump) pages.
+For more information on using choices and branching, refer to the [choice](https://github.com/S11m0niC/VNet/wiki/Setup-Commands#choice) command and [label](https://github.com/S11m0niC/VNet/wiki/Label)/[jump](https://github.com/S11m0niC/VNet/wiki/Game-Commands#jump) pages.
