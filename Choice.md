@@ -7,7 +7,7 @@ A choice consists of:
 * **Text** - The text describing the choice, displayed in the text area of the user interface.
 * **List of options** - A list of options for this choice. Every option corresponds to a button which appears when the choice is displayed.
 
-An options consists of:
+An option consists of:
 * **Text** - The text describing the option. Is written inside the button of the corresponding option.
 * **Destination** - The destination label. This is the label the script will jump to if the player selects the option.
 
