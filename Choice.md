@@ -8,9 +8,9 @@ A choice consists of:
 * **List of options** - A list of options for this choice. Every option corresponds to a button which appears when the choice is displayed.
 
 An option consists of:
-* **Text** - The text describing the option. Is written inside the button of the corresponding option.
+* **Text** - The text describing the option. It is written inside the button of the corresponding option.
 * **Destination** - The destination label. This is the label the script will jump to if the player selects the option.
 
-The destination label could be just a few lines of dialogue followed by a redirect back to the main story, or changes to certain variables, whole extra scenes, separate branches or even separate endings.
+The destination label could be just a few lines of dialogue followed by a redirect back to the main story, changes to certain variables, whole extra scenes, separate branches or even separate endings.
 
 For more information on using choices and branching, refer to the [choice](https://github.com/S11m0niC/VNet/wiki/Setup-Commands#choice) command and [label](https://github.com/S11m0niC/VNet/wiki/Label)/[jump](https://github.com/S11m0niC/VNet/wiki/Game-Commands#jump) pages.
