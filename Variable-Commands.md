@@ -65,17 +65,18 @@ Used to set an integer or boolean to specific value.
 * **value** - _required_. The value to set the integer or boolean to. For integers the value must be a whole number; for booleans, the value must be the word "true" or "false".
 
 ## If
-Used to check if an integer variable is more than, less than or equal to a certain value; or if a boolean variable if true or false.
+Used to check if an integer variable is more than, less than or equal to a certain value; or if a boolean variable if true or false. If the comparison is true, jumps to the provided label.
 
 **Structure:**
 
-`if <name> = <value>` - Check if an integer or boolean equals a certain value.
+`if <name> = <value> <label name>` - Jump if an integer or boolean equals a certain value.
 
-`if <name> > <value>` - Check if an integer is more than a certain value.
+`if <name> > <value> <label name>` - Jump if an integer is more than a certain value.
 
-`if <name> < <value>` - Check if an integer is less than a certain value.
+`if <name> < <value> <label name>` - Jump if an integer is less than a certain value.
 
 **Parameters**
 
 * **name** - _required_. The name of the variable to check.
 * **value** - _required_. The value to compare the variable to. For integers the value must be a whole number; for booleans, the value must be the word "true" or "false".
+* **label name** - _required_. The label to jump to.
