@@ -2,6 +2,11 @@ Sound effects and background music are additional ways to liven up the game. The
 
 Currently, you can only have one sound effect and one background song playing at the same time.
 
+A sound/song consists of:
+
+* **Name** - The name of the sound/song.
+* **Path** - The relative path to the sound file on disk.
+
 The officially supported sound file formats:
 
 * **MP3**
