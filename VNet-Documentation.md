@@ -10,6 +10,7 @@ Welcome to the VNet documentation!
     * [Game Commands](https://github.com/S11m0niC/VNet/wiki/Game-Commands)
     * [Variable Commands](https://github.com/S11m0niC/VNet/wiki/Variable-Commands)
     * [Text Commands](https://github.com/S11m0niC/VNet/wiki/Text-Commands)
+    * [Comments](https://github.com/S11m0niC/VNet/wiki/Comments)
 * [Game Elements](https://github.com/S11m0niC/VNet/wiki/Game-Elements)
     * [Label](https://github.com/S11m0niC/VNet/wiki/Label)
     * [Character](https://github.com/S11m0niC/VNet/wiki/Character)
