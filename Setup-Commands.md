@@ -1,0 +1,126 @@
+As mentioned, the setup commands are executed at startup (immediately after launching the game, during the splash screen display). As such, they can not be used once the game is started.
+
+List of setup commands:
+
+## Include
+Used to include other script files into the game. The script included can contain any combination of setup and game commands - the setup commands are executed immediately after the file is included, while the game commands can be accessed during the game by jumping to the appropriate labels. You can not start the game from an included script - the game always starts from "game.vnets".
+
+**Structure:**
+
+`include <script location>`
+
+**Parameters**
+
+* **script location** - _required_. The relative location of the script file.
+
+
+## Label
+Used to create a label in the script.
+
+**Structure:**
+
+`label <name>`
+
+**Parameters**
+
+* **name** - _required_. The name of the label.
+
+
+## Character
+Used to create a new character.
+
+**Structure:**
+
+`character <name> <mood name> <path>`
+
+**Parameters**
+
+* **name** - _required_. The name of the character.
+* **mood name** - _optional_. The name of the character mood the following image represents. If left blank, the image will represent the 'default' mood.
+* **path** - _optional_. The path to the image of the character in the desired mood. If left blank, no moods/images will be created.
+
+
+## Color
+Used to specify the color of a character. The color is used when the character speaks, for the character's name and/or the border around the character's text. The color is specified in RGB format.
+
+**Structure:**
+
+`color <character name> <R component> <G component> <B component>`
+
+**Parameters**
+
+* **character name** - _required_. The name of the character to be affected.
+* **R component** - _required_. The value of the red component of the color (0-255).
+* **G component** - _required_. The value of the green component of the color (0-255).
+* **B component** - _required_. The value of the blue component of the color (0-255).
+
+## Image
+Used to create background images, as well as add additional images to existing characters. The action depends on the format of the command.
+
+**Structure:**
+
+`image <name> <path>`
+
+`image <character name> <mood name> <path>`
+
+**Parameters**
+
+* **name** - _required_. The name of the created background.
+* **path** - _required_. The relative path to the image.
+* **character name** - _required_. The name of the character the image will be added to.
+* **mood name** - _required_. The name of the corresponding mood for the image.
+
+## Sound
+Used to create a sound effect.
+
+**Structure:**
+
+`sound <name> <path>`
+
+**Parameters**
+
+* **name** - _required_. The name of the created sound.
+* **path** - _required_. The path to the sound file.
+
+## Music
+Used to create a background music track.
+
+**Structure:**
+
+`music <name> <path>`
+
+**Parameters**
+
+* **name** - _required_. The name of the created song.
+* **path** - _required_. The path to the song file.
+## Video
+Used to create a playable video.
+
+**Structure:**
+
+`video <name> <path>`
+
+**Parameters**
+
+* **name** - _required_. The name of the created video.
+* **path** - _required_. The path to the video file.
+
+## Choice
+Used to create and edit choices. The action depends on the command format.
+
+**Structure:**
+
+`choice create <choice name>`
+
+`choice <choice name> set text <choice text>`
+
+`choice <choice name> add <option text> <destination label>`
+
+**Parameters**
+
+* **choice name** - _required_. The name of the choice to be created or edited.
+* **choice text** - _required_. The text shown in the text area when the choice is on screen.
+* **option text** - _required_. The text shown in the button for a specific option.
+* **destination label** - _required_. The script label that the option will lead to if chosen.
+
+Next: 
