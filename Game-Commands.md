@@ -74,6 +74,7 @@ Plays a sound effect, song or video.
 * **pause** - _optional_. The game will not execute the next line of script until the player triggers the execution.
 * **repeat** - _optional_. The game will repeat the sound/music until manually stopped in script. Can not be used on videos.
 * **progress** - _optional_. The game will still allow the player to progress through the script by clicking when the video is playing in the background. Only applicable when playing video.
+* **hide** - _optional_. The user interface will hide when the video plays, and reappear after the video ends. If you hide the UI manually before or during the video, it will not reappear at the end.
 
 ## Stop
 Stops a sound effect, background music or both.
