@@ -123,4 +123,4 @@ Used to create and edit choices. The action depends on the command format.
 * **option text** - _required_. The text shown in the button for a specific option.
 * **destination label** - _required_. The script label that the option will lead to if chosen.
 
-Next: [game commands](https://github.com/S11m0niC/VNet/wiki/Game-Commands)
+Next: [Game commands](https://github.com/S11m0niC/VNet/wiki/Game-Commands)
