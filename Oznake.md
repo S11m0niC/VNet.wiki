@@ -2,7 +2,6 @@ Oznake so glavna metoda za navigacijo po skripti. Koristne so za ločevanje delo
 
 Oznake se prav tako uporabljajo za povezovanje ločenih skriptnih datotek - skok do oznake v drugi skripti je enak skoku do oznake v trenutni.
 
-See the [label](https://github.com/S11m0niC/VNet/wiki/Setup-Commands#label) page and the [jump](https://github.com/S11m0niC/VNet/wiki/Game-Commands#jump) page for more info on using labels.
 Glej stran ukazov [label](https://github.com/S11m0niC/VNet/wiki/Nastavitveni-Ukazi#label) in [jump](https://github.com/S11m0niC/VNet/wiki/Ukazi-V-Igri#jump) za več informacij o uporabi. 
 
 Sledi primer uporabe oznak in izbir za tvorbo interaktivne igre:
