@@ -9,6 +9,7 @@ Dobrodošli v VNet dokumentaciji!
     * [Nastavitveni ukazi](https://github.com/S11m0niC/VNet/wiki/Nastavitveni-Ukazi)
     * [Ukazi v igri](https://github.com/S11m0niC/VNet/wiki/Ukazi-V-Igri)
     * [Ukazi za spremenljivke](https://github.com/S11m0niC/VNet/wiki/Ukazi-Za-Spremenljivke)
+    * [Kombinirani ukazi](https://github.com/S11m0niC/VNet/wiki/Kombinirani-Ukazi)
     * [Ukazi za besedilo](https://github.com/S11m0niC/VNet/wiki/Ukazi-Za-Besedilo)
     * [Komentarji](https://github.com/S11m0niC/VNet/wiki/Komentarji)
 * [Igralno okolje](https://github.com/S11m0niC/VNet/wiki/Igralno-Okolje)
