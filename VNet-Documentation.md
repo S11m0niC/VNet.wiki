@@ -20,7 +20,7 @@ Welcome to the VNet documentation!
     * [Video](https://github.com/S11m0niC/VNet/wiki/Video)
     * [Variable](https://github.com/S11m0niC/VNet/wiki/Variable)
     * [Choice](https://github.com/S11m0niC/VNet/wiki/Choice)
-* [Static Elements](https://github.com/S11m0niC/VNet/wiki/Static-Elements)
+* [Splash Screen](https://github.com/S11m0niC/VNet/wiki/Splash-Screen)
 * [Main Menu](https://github.com/S11m0niC/VNet/wiki/Main-Menu)
     * [Options Screen](https://github.com/S11m0niC/VNet/wiki/Options-Screen)
 * [Saving and Loading](https://github.com/S11m0niC/VNet/wiki/Saving-And-Loading)
