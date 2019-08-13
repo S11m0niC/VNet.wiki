@@ -6,7 +6,7 @@ The screen consists of several elements:
 * **Characters** - Up to 3 characters displayed on screen.
 * **Character Name** - The name of the character currently talking. Can be blank in some cases or if desired.
 * **Character Text** - The currently shown text.
-* **Save Button** - Button to save the game. See saving and loading.
+* **Save Button** - Button to save the game. See [saving and loading](https://github.com/S11m0niC/VNet/wiki/Saving-And-Loading).
 * **Menu Button** - Button to return to the main menu.
 * **Exit Button** - Button to exit the game.
 
