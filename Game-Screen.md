@@ -10,7 +10,7 @@ The screen consists of several elements:
 * **Menu Button** - Button to return to the main menu.
 * **Exit Button** - Button to exit the game.
 
-There can be up to 3 characters (more specifically character moods) displayed at once in positions "left", "center" and "right."
+There can be up to 3 characters (more specifically, character moods) displayed at once in positions "left", "center" and "right."
 
 If there is a video playing, the background and characters will be covered. The user interface (i.e. the names, text, borders and buttons) can be hidden if desired.
 
