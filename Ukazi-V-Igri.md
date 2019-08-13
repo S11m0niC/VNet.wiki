@@ -35,7 +35,7 @@ Za prikaz raznih elementov igre - odvisno od strukture ukaza.
 **Dodatni parametri**
 
 * **pause** - _neobvezno_. Igra ne bo samodejno izvedla naslednje vrstice v skripti.
-* **fade** - _neobvezno_. Določi trajanje "fade in" animacije za ozadje/lik. Format: `fade x`, x je trajanje v milisekundah. Če ni podano, se bo ozadje/lik pojavilo v trenutku brez animacije.
+* **fade** - _neobvezno_. Določi trajanje "fade-in" animacije za ozadje/lik. Format: `fade x`, x je trajanje v milisekundah. Če ni podano, se bo ozadje/lik pojavilo v trenutku, brez animacije.
 
 ## Clear
 Za brisanje ozadja/lika z zaslona.
@@ -46,64 +46,64 @@ Za brisanje ozadja/lika z zaslona.
 
 `clear [additional parameters]` - odstrani vse like.
 
-`clear <position> [additional parameters]` - odstrani lik na določeni poziciji.
+`clear <položaj> [additional parameters]` - odstrani lik na določenem položaju.
 
-`clear <character name> [additional parameters]` - odstrani lik z določenim imenom.
+`clear <ime lika> [additional parameters]` - odstrani lik z določenim imenom.
 
 **Parametri**
 
-* **position** - _obvezno_. The onscreen position of the character to clear. Can be "left", "right" or "center".
-* **character name** - _obvezno_. The name of the character to clear. Must correspond with a name of a character currently on screen.
+* **položaj** - _obvezno_. Položaj na zaslonu, ki ga želimo izprazniti. Lahko je "left" (levo), "center" (sredina) ali "right" (desno).
+* **ime lika** - _obvezno_. Ime lika, ki ga želimo izbrisati. Mora ustrezati imenu enega izmed likov na zaslonu.
 
 **Dodatni parametri**
 
 * **pause** - _neobvezno_. Igra ne bo samodejno izvedla naslednje vrstice v skripti.
-* **fade** - _neobvezno_. Specifies the fade-out duration for the background/character. Format: `fade x`, x being the duration in miliseconds. If not specified, the disappearance will be instant (no fade-out)
+* **fade** - _neobvezno_. Določi trajanje "fade-out" animacije za ozadje/lik. Format: `fade x`, x je trajanje v milisekundah. Če ni podano, bo ozadje/lik izginil v trenutku, brez animacije.
 
 ## Play
-Plays a sound effect, song or video.
+Predvaja zvočni efekt, glasbo ali video.
 
 **Struktura:**
 
-`play <sound/song/video name> <volume> [dodatni parametri]`
+`play <ime zvoka/pesmi/videa> <glasnost> [dodatni parametri]`
 
 **Parametri**
 
-* **sound/song/video name** - _obvezno_. The name of the sound, song or video to be played. If multiple different elements have the same name, the sound effect takes precedence.
-* **volume** - _neobvezno_. The volume to play the sound/music/video at. The range is `0.0` to `1.0`. If not specified, the sound/music/video will be played at full volume. This volume is multiplied by the user specified volume in the options.
+* **ime zvoka/pesmi/videa** - _obvezno_. Ime zvoka/pesmi/videa, ki bo predvajan.
+* **volume** - _neobvezno_. Glasnost, s katero se bo predvajal omenjena medijska vsebina. Podpira vrednosti med 0.0 in 1.0. Ta vrednost je pomnožena z glasnostjo, katero je izbral uporabnik v nastavitvah (upošteva nastavitev za glasnost zvoka).
 
 **Dodatni parametri**
 
 * **pause** - _neobvezno_. Igra ne bo samodejno izvedla naslednje vrstice v skripti.
-* **repeat** - _neobvezno_. The game will repeat the sound/music until manually stopped in script. Can not be used on videos.
-* **progress** - _neobvezno_. The game will still allow the player to progress through the script by clicking when the video is playing in the background. Only applicable when playing video.
-* **hide** - _optional_. The user interface will hide when the video plays, and reappear after the video ends. If you hide the UI manually before or during the video, it will not reappear at the end.
+* **repeat** - _neobvezno_. Igra bo ponavljala zvok/pesem, dokler ne bo ročno ustavljen v skripti. Ne deluje na videih.
+* **progress** - _neobvezno_. Igra bo dovolila uporabniške vhode in s tem nadaljevanje skozi igro. Deluje samo na videih.
+* **hide** - _neobvezno_. Uporabniški vmesnik se bo skril ob predvajanju videa, ter ponovno pojavil s koncem videa. Če je bil vmesnik ročno skrit pred/med videom, se ne bo pojavil.
 
 ## Stop
-Stops a sound effect, background music or both.
+Ustavi zvočni efekt, glasbo ali video.
 
 **Struktura:**
 
-`stop sound [dodatni parametri]` - Stops the current sound effect.
+`stop sound [dodatni parametri]` - Ustavi trenutni zvočni efekt.
 
-`stop music [dodatni parametri]` - Stops the background music.
+`stop music [dodatni parametri]` - Ustavi trenutno glasbo.
 
 `stop video [dodatni parametri]` - Ustavi trenutni video.
 
-`stop [dodatni parametri]` - Stops both the current sound effect and the background music.
+`stop [dodatni parametri]` - Ustavi tako zvočni efekt kot glasbo.
 
 **Dodatni parametri**
 
 * **pause** - _neobvezno_. Igra ne bo samodejno izvedla naslednje vrstice v skripti.
 
 ## Ui
-Hides or shows the game user interface (the character names, lines, borders and buttons). Often used before showing video, as the game does not hide the UI by default. This same effect can be triggered by the player by right clicking on the game window.
+Skrije ali prikaže uporabniški vmesnik (imena likov, besedilo, okvirji in gumbi). Pogosto uporabljeno pred prikazovanjem videa, saj privzeto igra ne skrije teh elementov. Enak efekt lahko sproši igralec z desnim klikom na okno med igro.
 
 **Struktura:**
 
-`ui hide [dodatni parametri]` - Hides the UI.
+`ui hide [dodatni parametri]` - skrije uporabniški vmesnik.
 
-`ui show [dodatni parametri]` - Shows the UI.
+`ui show [dodatni parametri]` - prikaže uporabniški vmesnik.
 
 **Dodatni parametri**
 
