@@ -3,7 +3,7 @@ Dobrodošli v VNet dokumentaciji!
 ***
 
 ### Vsebina:
-* [Začetek](https://github.com/S11m0niC/VNet/wiki/Zacetek)
+* [Začetek](https://github.com/S11m0niC/VNet/wiki/Začetek)
 * [VNet Skriptni jezik](https://github.com/S11m0niC/VNet/wiki/VNet-Skriptni-Jezik)
     * [Vrste ukazov](https://github.com/S11m0niC/VNet/wiki/Vrste-Ukazov)
     * [Nastavitveni ukazi](https://github.com/S11m0niC/VNet/wiki/Nastavitveni-Ukazi)
@@ -20,7 +20,7 @@ Dobrodošli v VNet dokumentaciji!
     * [Videi](https://github.com/S11m0niC/VNet/wiki/Videi)
     * [Spremenljivke](https://github.com/S11m0niC/VNet/wiki/Spremenljivke)
     * [Izbire](https://github.com/S11m0niC/VNet/wiki/Izbire)
-* [Začetni zaslon](https://github.com/S11m0niC/VNet/wiki/Zacetni-Zaslon)
+* [Začetni zaslon](https://github.com/S11m0niC/VNet/wiki/Začetni-Zaslon)
 * [Glavni meni](https://github.com/S11m0niC/VNet/wiki/Glavni-Meni)
     * [Nastavitve](https://github.com/S11m0niC/VNet/wiki/Nastavitve)
 * [Shranjevanje in nalaganje](https://github.com/S11m0niC/VNet/wiki/Shranjevanje-In-Nalaganje)
