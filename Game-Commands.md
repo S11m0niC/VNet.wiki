@@ -85,6 +85,8 @@ Stops a sound effect, background music or both.
 
 `stop music [additional parameters]` - Stops the background music.
 
+`stop video [additional parameters]` - Stop the currently playing video.
+
 `stop [additional parameters]` - Stops both the current sound effect and the background music.
 
 **Additional parameters**
