@@ -1,114 +1,117 @@
-Game commands are executed during gameplay. They allow you to use the elements you created at startup and actually craft your game.
+Igralni ukazi se izvedejo med igro. Omogočajo prikaz in uporabo elementov, ustvarjenih v nastavitvenih ukazih.
 
-List of game commands:
+Seznam igralnih ukazov:
 
 ## Jump
-Used to jump to a label in your scripts. The label can be located in any script and it can be declared before or after the jump command.
+Za skok na določeno oznako. Oznaka se lahko nahaja v poljubni skripti in na poljubnem mestu, pred ali za ukazom skoka.
 
-**Structure:**
+**Struktura:**
 
-`jump <label name>`
+`jump <ime oznake>`
 
-**Parameters**
+**Parametri**
 
-* **label name** - _required_. The name of the label to jump to.
+* **ime oznake** - _obvezno_. Ime oznake, na katero želite skočiti.
 
 ## Show
-Used to show various gameplay elements, depending on the command structure.
+Za prikaz raznih elementov igre - odvisno od strukture ukaza.
 
-**Structure:**
+**Struktura:**
 
-`show <background name> [additional parameters]`
+`show <ime ozadja> [dodatni parametri]`
 
-`show <choice name>`
+`show <ime izbire>`
 
-`show <character name> <mood name> <position> [additional parameters]`
+`show <ime lika> <ime razpoloženja> <položaj> [dodatni parametri]`
 
-**Parameters**
+**Parametri**
 
-* **background name** - _required_. The name of the background to show.
-* **choice name** - _required_. The name of the choice to show.
-* **character name** - _required_. The name of the character to show.
-* **mood name** - _required_. The name of the mood to show the character in.
-* **position** - optional. The onscreen position to show the character in. Can be "left", "center", or "right." If no position is given, the character is shown in center position.
+* **ime ozadja** - _obvezno_. Ime ozadja za prikaz.
+* **ime izbire** - _obvezno_. Ime izbire za prikaz.
+* **ime lika** - _obvezno_. Ime lika za prikaz.
+* **ime razpoloženja** - _obvezno_. Ime razpoloženja lika.
+* **položaj** - _neobvezno_. Pozicija, na kateri naj se lik prikaže. Lik se lahko nahaja "left" (leva stran zaslona), "center" (sredina zaslona) ali "right" (desna stran zaslona). Če pozicija ni podana, se bo lik nahajal na sredini.
 
-**Additional parameters**
+**Dodatni parametri**
 
-* **pause** - optional_. The game will not execute the next line of script until the player triggers the execution.
-* **fade** - _optional_. Specifies the fade-in duration for the background/character. Format: `fade x`, x being the duration in miliseconds. If not specified, the appearance will be instant (no fade-in)
+* **pause** - _neobvezno_. Igra ne bo samodejno izvedla naslednje vrstice v skripti.
+* **fade** - _neobvezno_. Določi trajanje "fade in" animacije za ozadje/lik. Format: `fade x`, x je trajanje v milisekundah. Če ni podano, se bo ozadje/lik pojavilo v trenutku brez animacije.
 
 ## Clear
-Used to clear a character or background from the screen.
+Za brisanje ozadja/lika z zaslona.
 
-**Structure:**
+**Struktura:**
 
-`clear background [additional parameters]` - clears the background.
+`clear background [additional parameters]` - odstrani ozadje.
 
-`clear [additional parameters]` - clears all characters.
+`clear [additional parameters]` - odstrani vse like.
 
-`clear <position> [additional parameters]` - clears a specific character.
+`clear <position> [additional parameters]` - odstrani lik na določeni poziciji.
 
-**Parameters**
+`clear <character name> [additional parameters]` - odstrani lik z določenim imenom.
 
-* **position** - _required_. The onscreen position of the character to clear. Can be "left", "right" or "center".
+**Parametri**
 
-**Additional parameters**
+* **position** - _obvezno_. The onscreen position of the character to clear. Can be "left", "right" or "center".
+* **character name** - _obvezno_. The name of the character to clear. Must correspond with a name of a character currently on screen.
 
-* **pause** - optional_. The game will not execute the next line of script until the player triggers the execution.
-* **fade** - _optional_. Specifies the fade-out duration for the background/character. Format: `fade x`, x being the duration in miliseconds. If not specified, the disappearance will be instant (no fade-out)
+**Dodatni parametri**
+
+* **pause** - _neobvezno_. Igra ne bo samodejno izvedla naslednje vrstice v skripti.
+* **fade** - _neobvezno_. Specifies the fade-out duration for the background/character. Format: `fade x`, x being the duration in miliseconds. If not specified, the disappearance will be instant (no fade-out)
 
 ## Play
 Plays a sound effect, song or video.
 
-**Structure:**
+**Struktura:**
 
-`play <sound/song/video name> <volume> [additional parameters]`
+`play <sound/song/video name> <volume> [dodatni parametri]`
 
-**Parameters**
+**Parametri**
 
-* **sound/song/video name** - _required_. The name of the sound, song or video to be played. If multiple different elements have the same name, the sound effect takes precedence.
-* **volume** - _optional_. The volume to play the sound/music/video at. The range is `0.0` to `1.0`. If not specified, the sound/music/video will be played at full volume. This volume is multiplied by the user specified volume in the options.
+* **sound/song/video name** - _obvezno_. The name of the sound, song or video to be played. If multiple different elements have the same name, the sound effect takes precedence.
+* **volume** - _neobvezno_. The volume to play the sound/music/video at. The range is `0.0` to `1.0`. If not specified, the sound/music/video will be played at full volume. This volume is multiplied by the user specified volume in the options.
 
-**Additional parameters**
+**Dodatni parametri**
 
-* **pause** - _optional_. The game will not execute the next line of script until the player triggers the execution.
-* **repeat** - _optional_. The game will repeat the sound/music until manually stopped in script. Can not be used on videos.
-* **progress** - _optional_. The game will still allow the player to progress through the script by clicking when the video is playing in the background. Only applicable when playing video.
+* **pause** - _neobvezno_. Igra ne bo samodejno izvedla naslednje vrstice v skripti.
+* **repeat** - _neobvezno_. The game will repeat the sound/music until manually stopped in script. Can not be used on videos.
+* **progress** - _neobvezno_. The game will still allow the player to progress through the script by clicking when the video is playing in the background. Only applicable when playing video.
 * **hide** - _optional_. The user interface will hide when the video plays, and reappear after the video ends. If you hide the UI manually before or during the video, it will not reappear at the end.
 
 ## Stop
 Stops a sound effect, background music or both.
 
-**Structure:**
+**Struktura:**
 
-`stop sound [additional parameters]` - Stops the current sound effect.
+`stop sound [dodatni parametri]` - Stops the current sound effect.
 
-`stop music [additional parameters]` - Stops the background music.
+`stop music [dodatni parametri]` - Stops the background music.
 
 `stop video [dodatni parametri]` - Ustavi trenutni video.
 
-`stop [additional parameters]` - Stops both the current sound effect and the background music.
+`stop [dodatni parametri]` - Stops both the current sound effect and the background music.
 
-**Additional parameters**
+**Dodatni parametri**
 
-* **pause** - _optional_. The game will not execute the next line of script until the player triggers the execution.
+* **pause** - _neobvezno_. Igra ne bo samodejno izvedla naslednje vrstice v skripti.
 
 ## Ui
 Hides or shows the game user interface (the character names, lines, borders and buttons). Often used before showing video, as the game does not hide the UI by default. This same effect can be triggered by the player by right clicking on the game window.
 
-**Structure:**
+**Struktura:**
 
-`ui hide [additional parameters]` - Hides the UI.
+`ui hide [dodatni parametri]` - Hides the UI.
 
-`ui show [additional parameters]` - Shows the UI.
+`ui show [dodatni parametri]` - Shows the UI.
 
-**Additional parameters**
+**Dodatni parametri**
 
-* **pause** - _optional_. The game will not execute the next line of script until the player triggers the execution.
+* **pause** - _neobvezno_. Igra ne bo samodejno izvedla naslednje vrstice v skripti.
 
 ## Save
-Saves the game to the autosave slot.
+Shrani igro v prostor za samodejno shranjevanje.
 
-**Structure:**
+**Struktura:**
 
 `save`
