@@ -18,5 +18,4 @@ Igralec lahko skrije in prikaže uporabniški vmesnik z desnim klikom kdajkoli m
 
 Ko se na zaslonu pojavi izbira, mora igralec izbrati eno izmed možnosti preden lahko nadaljuje. Uporabniški vmesnik ostane viden, torej lahko igralec shrani in zapusti igro, ter ob nalaganju izbere drugo možnost.
 
-For more information in screen elements, see the [game elements](https://github.com/S11m0niC/VNet/wiki/Game-Elements) category.
 Za več informacij o elementih igre, glej kategorijo [igralni elementi](https://github.com/S11m0niC/VNet/wiki/Igralni-Elementi).
