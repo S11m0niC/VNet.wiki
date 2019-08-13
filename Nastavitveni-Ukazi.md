@@ -1,128 +1,129 @@
-As mentioned, the setup commands are executed at startup (immediately after launching the game, during the splash screen display). As such, they can not be used once the game is started.
+Nastavitveni ukazi se izvedejo ob zagonu (med prikazom začetnega zaslona). Kot taki se ne morejo uporabljati med tem, ko igra teče. Ob zagonu se izvedejo vsi taki ukazi, tudi če se nahajajo med ali za igralnimi.
 
-List of setup commands:
+Seznam nastavitvenih ukazov:
 
 ## Include
-Used to include other script files into the game. The script included can contain any combination of setup and game commands - the setup commands are executed immediately after the file is included, while the game commands can be accessed during the game by jumping to the appropriate labels. You can not start the game from an included script - the game always starts from "game.vnets".
+Z njim vključite druge skripte v svojo igro (druge .vnets datoteke). Te skripte lahko vsebujejo tako nastavitvene kot igralne ukaze - nastavitveni se izvedejo ob zagonu, do igralnih pa pridete z uporabo oznak in skokov. Igra se ne more začeti iz vključene skripte - prvi igralni ukaz mora biti v "game.vnets".
 
-**Structure:**
+**Struktura:**
 
-`include <script location>`
+`include <lokacija skripte>`
 
-**Parameters**
+**Parametri**
 
-* **script location** - _required_. The relative location of the script file.
+* **lokacija skripte** - _obvezno_. Relativna pot skripte na disku (primer: .\scripts\xx.vnets)
 
 
 ## Label
-Used to create a label in the script.
+Za tvorbo oznake.
 
-**Structure:**
+**Struktura:**
 
-`label <name>`
+`label <ime>`
 
-**Parameters**
+**Parametri**
 
-* **name** - _required_. The name of the label.
+* **ime** - _obvezno_. Ime oznake.
 
 
 ## Character
-Used to create a new character or edit the abbreviation of an existing character.
+Za kreacijo novega lika ali določanje okrajšave za lik.
 
-**Structure:**
+**Struktura:**
 
-`character <name> <mood name> <path>` - Create new character.
+`character <ime> <ime razpoloženja> <pot>` - Kreacija lika.
 
-`character <name> abbreviation <abbreviation>` - Edit the abbreviation of a character.
+`character <ime> abbreviation <okrajšava>` - Določanje okrajšave lika.
 
-**Parameters**
+**Parametri**
 
-* **name** - _required_. The name of the character.
-* **mood name** - _optional_. The name of the character mood the following image represents. If left blank, the image will represent the 'default' mood.
-* **path** - _optional_. The path to the image of the character in the desired mood. If left blank, no moods/images will be created.
-* **abbreviation** - _required_. The abbreviation to add to the character.
+* **ime** - _obvezno_. Ime lika.
+* **ime razpoloženja** - _neobvezno_. Ime razpoloženja. Če ni podano, podana pa je pot do slike, bo ustvarjeno "default" razpoloženje.
+* **pot** - _neobvezno_. Relativna pot do slike za željeno razpoloženje. Če ni podana, ne bo ustvarjeno nobeno razpoloženje/slika.
+* **okrajšava** - _obvezno_. Željena okrajšava za lik.
 
 ## Color
-Used to specify the color of a character. The color is used when the character speaks, for the character's name and/or the border around the character's text. The color is specified in RGB format.
+Za dodajanje barve liku. Barva se uporablja za barvanje imena in/ali obrobe teksta, ko lik govori. Barva je podana v RGB formatu (rdeča, zelena, modra)
 
-**Structure:**
+**Struktura:**
 
-`color <character name> <R component> <G component> <B component>`
+`color <ime lika> <R komponenta> <G komponenta> <B komponenta>`
 
-**Parameters**
+**Parametri**
 
-* **character name** - _required_. The name of the character to be affected.
-* **R component** - _required_. The value of the red component of the color (0-255).
-* **G component** - _required_. The value of the green component of the color (0-255).
-* **B component** - _required_. The value of the blue component of the color (0-255).
+* **ime lika** - _obvezno_. Ime lika, kateremu spreminjamo barvo.
+* **R komponenta** - _obvezno_. Vrednost rdeče komponente barve (0-255).
+* **G komponenta** - _obvezno_. Vrednost zelene komponente barve (0-255).
+* **B komponenta** - _obvezno_. Vrednost modre komponente barve (0-255).
 
 ## Image
-Used to create background images, as well as add additional images to existing characters. The action depends on the format of the command.
+Za kreiranje ozadij ter dodajanje slik obstoječim likom - odvisno od oblike ukaza.
 
-**Structure:**
+**Struktura:**
 
-`image <name> <path>`
+`image <ime> <pot>`
 
-`image <character name> <mood name> <path>`
+`image <ime lika> <ime razpoloženja> <pot>`
 
-**Parameters**
+**Parametri**
 
-* **name** - _required_. The name of the created background.
-* **path** - _required_. The relative path to the image.
-* **character name** - _required_. The name of the character the image will be added to.
-* **mood name** - _required_. The name of the corresponding mood for the image.
+* **ime** - _obvezno_. Ime ustvarjenega ozadja.
+* **pot** - _obvezno_. Relativna pot do slike.
+* **ime lika** - _obvezno_. Ime lika, kateremu dodajamo ozadje.
+* **ime razpoloženja** - _obvezno_. Ime razpoloženja, katero dodajamo.
 
 ## Sound
-Used to create a sound effect.
+Za kreacijo zvočnih efektov.
 
-**Structure:**
+**Struktura:**
 
-`sound <name> <path>`
+`sound <ime> <pot>`
 
-**Parameters**
+**Parametri**
 
-* **name** - _required_. The name of the created sound.
-* **path** - _required_. The path to the sound file.
+* **ime** - _obvezno_. Ime nastalega zvoka.
+* **pot** - _obvezno_. Relativna pot do zvočne datoteke.
 
 ## Music
-Used to create a background music track.
+Za kreacijo glasbe za ozadje.
 
-**Structure:**
+**Struktura:**
 
-`music <name> <path>`
+`music <ime> <pot>`
 
-**Parameters**
+**Parametri**
 
-* **name** - _required_. The name of the created song.
-* **path** - _required_. The path to the song file.
+* **ime** - _obvezno_. Ime nastale pesmi.
+* **pot** - _obvezno_. Relativna pot do zvočne datoteke.
+
 ## Video
-Used to create a playable video.
+Za kreacijo videa.
 
-**Structure:**
+**Struktura:**
 
-`video <name> <path>`
+`video <ime> <pot>`
 
-**Parameters**
+**Parametri**
 
-* **name** - _required_. The name of the created video.
-* **path** - _required_. The path to the video file.
+* **ime** - _obvezno_. Ime nastalega videa.
+* **pot** - _obvezno_. Relativna pot do video datoteke.
 
 ## Choice
-Used to create and edit choices. The action depends on the command format.
+Za ustvarjanje in urejanje izbir. Učinek odvisen od formata ukaza.
 
-**Structure:**
+**Struktura:**
 
-`choice create <choice name>`
+`choice create <ime izbire>`
 
-`choice <choice name> set text <choice text>`
+`choice <ime izbire> set text <besedilo izbire>`
 
-`choice <choice name> add <option text> <destination label>`
+`choice <ime izbire> add <besedilo možnosti> <ciljna oznaka>`
 
-**Parameters**
+**Parametri**
 
-* **choice name** - _required_. The name of the choice to be created or edited.
-* **choice text** - _required_. The text shown in the text area when the choice is on screen.
-* **option text** - _required_. The text shown in the button for a specific option.
-* **destination label** - _required_. The script label that the option will lead to if chosen.
+* **ime izbire** - _obvezno_. Ime izbire za kreacijo ali urejanje.
+* **besedilo izbire** - _obvezno_. Besedilo prikazano v okvirju za tekst, ko je prikazana izbira.
+* **besedilo možnosti** - _obvezno_. Besedilo prikazano v gumbu za specifično možnost.
+* **ciljna oznaka** - _obvezno_. Ime oznake, na katero bo skočila skripta.
 
-Next: [Game commands](https://github.com/S11m0niC/VNet/wiki/Game-Commands)
+Naslednje: [Ukazi v igri](https://github.com/S11m0niC/VNet/wiki/Ukazi-V-Igri)
