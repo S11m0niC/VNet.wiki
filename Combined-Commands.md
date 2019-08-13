@@ -9,7 +9,7 @@ Used to declare a name for aspects of the game not distinctly created and manage
 
 `name game <name>` - Used to rename your game. This name will show in the main menu as well as in the window title.
 
-`name protagonist <protagonist>` - Used to name your protagonist. This name will show ingame when the playable character speaks.
+`name protagonist <name>` - Used to name your protagonist. This name will show ingame when the playable character speaks.
 
 **Parameters**
 
