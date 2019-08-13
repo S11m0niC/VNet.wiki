@@ -9,4 +9,10 @@ When your game is finished loading, the main menu will appear. It contains sever
 
 On the bottom right of the main menu there is the language selector. By clicking on the button, the player can cycle through the available languages. Currently, those languages are:
 * **EN** (English)
-* **SI** (Slovene).
+* **SI** (Slovene)
+
+***
+
+You can set the main menu background image and background music by declaring them like any other images or music, but setting their names to "menu_background" and "menu_music" respectively. If these are not set, the menu will have a black background and no music.
+
+The menu background and music also persist in the load game screen and the options screen.
