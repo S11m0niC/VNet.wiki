@@ -46,11 +46,14 @@ Used to clear a character or background from the screen.
 
 `clear [additional parameters]` - clears all characters.
 
-`clear <position> [additional parameters]` - clears a specific character.
+`clear <position> [additional parameters]` - clears a specific position.
+
+`clear <character name> [additional parameters]` - clears a specific character.
 
 **Parameters**
 
 * **position** - _required_. The onscreen position of the character to clear. Can be "left", "right" or "center".
+* **character name** - _required_. The name of the character to clear. Must correspond with a name of a character currently on screen.
 
 **Additional parameters**
 
