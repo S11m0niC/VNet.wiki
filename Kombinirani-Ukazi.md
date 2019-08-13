@@ -13,4 +13,4 @@ Za določanje imena delov igre, ki niso ustvarjeni ali nadzorovani znotraj skrip
 
 **Parametri**
 
-* **name** - obvezno. Ime, katerega želite določiti.
+* **ime** - _obvezno_. Ime, katerega želite določiti.
