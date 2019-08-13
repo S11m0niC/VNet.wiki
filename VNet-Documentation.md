@@ -9,6 +9,7 @@ Welcome to the VNet documentation!
     * [Setup Commands](https://github.com/S11m0niC/VNet/wiki/Setup-Commands)
     * [Game Commands](https://github.com/S11m0niC/VNet/wiki/Game-Commands)
     * [Variable Commands](https://github.com/S11m0niC/VNet/wiki/Variable-Commands)
+    * [Combined Commands](https://github.com/S11m0niC/VNet/wiki/Combined-Commands)
     * [Text Commands](https://github.com/S11m0niC/VNet/wiki/Text-Commands)
     * [Comments](https://github.com/S11m0niC/VNet/wiki/Comments)
 * [Game Screen](https://github.com/S11m0niC/VNet/wiki/Game-Screen)
