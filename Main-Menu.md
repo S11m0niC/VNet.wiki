@@ -13,6 +13,6 @@ On the bottom right of the main menu there is the language selector. By clicking
 
 ***
 
-You can set the main menu background image and background music by declaring them like any other images or music, but setting their names to "menu_background" and "menu_music" respectively. If these are not set, the menu will have a black background and no music.
+You can set the main menu background image and background music by declaring them like any other images or music, but setting their names to **"menu_background"** and **"menu_music"**, respectively. If these are not set, the menu will have a black background and no music.
 
 The menu background and music also persist in the load game screen and the options screen.
