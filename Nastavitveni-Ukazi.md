@@ -126,4 +126,17 @@ Za ustvarjanje in urejanje izbir. Učinek odvisen od formata ukaza.
 * **besedilo možnosti** - _obvezno_. Besedilo prikazano v gumbu za specifično možnost.
 * **ciljna oznaka** - _obvezno_. Ime oznake, na katero bo skočila skripta.
 
+## Font
+Nastavi pisavo za igro. Nastavite lahko dve različni pisavi; eno za uporabniški vmesnik (vključno z meniji) ter eno za besedilo znotraj igre (imena in tekst likov ter besedilo v odločitvah).
+
+**Struktura:**
+
+`font ui <ime pisave>` - nastavi pisavo za uporabniški vmesnik.
+
+`font game <ime pisave>` - nastavi pisavo za besedilo znotraj igre.
+
+**Parametri**
+
+* **ime pisave** - _obvezno_. Ime pisave. Igra trenutno podpira le pisave, vključene v operacijski sistem Windows. Če ime pisave ni veljavno ali prepoznano, pisava ostane enaka.
+
 Naslednje: [Ukazi v igri](https://github.com/S11m0niC/VNet/wiki/Ukazi-V-Igri)
