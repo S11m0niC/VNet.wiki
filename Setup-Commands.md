@@ -126,13 +126,15 @@ Used to create and edit choices. The action depends on the command format.
 * **destination label** - _required_. The script label that the option will lead to if chosen.
 
 ## Font
-Used to set the font for the game. There are two different places you can set the font for: the user interface (including all the menus) and the game text (including names and choice text).
+Used to set the font for the game. There are three different places you can set the font for: the user interface (including all the menus and choice buttons), the game text and the character name text.
 
 **Structure:**
 
 `font ui <font name>` - sets the font for the user interface.
 
-`font game <font name>` - sets the font for ingame text.
+`font name <font name>` - sets the font for character names.
+
+`font text <font name>` - sets the font for ingame text.
 
 **Parameters**
 
