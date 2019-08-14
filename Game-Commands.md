@@ -115,3 +115,10 @@ Saves the game to the autosave slot.
 **Structure:**
 
 `save`
+
+## End
+Ends the game and returns the player to the main menu.
+
+**Structure:**
+
+`end`
