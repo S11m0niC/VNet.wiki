@@ -115,3 +115,10 @@ Shrani igro v prostor za samodejno shranjevanje.
 **Struktura:**
 
 `save`
+
+## End
+Konča igro in vrne igralca na glavni meni.
+
+**Struktura:**
+
+`end`
