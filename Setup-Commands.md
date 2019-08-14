@@ -125,4 +125,17 @@ Used to create and edit choices. The action depends on the command format.
 * **option text** - _required_. The text shown in the button for a specific option.
 * **destination label** - _required_. The script label that the option will lead to if chosen.
 
+## Font
+Used to set the font for the game. There are two different places you can set the font for: the user interface (including all the menus) and the game text (including names and choice text).
+
+**Structure:**
+
+`font ui <font name>` - sets the font for the user interface.
+
+`font game <font name>` - sets the font for ingame text.
+
+**Parameters**
+
+* **font name** - _required_. The name of the font family. The engine currently supports only the default windows fonts. If the font name is invalid, the font will remain default.
+
 Next: [Game commands](https://github.com/S11m0niC/VNet/wiki/Game-Commands)
