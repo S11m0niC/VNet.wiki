@@ -35,12 +35,20 @@ Za kreacijo novega lika ali določanje okrajšave za lik.
 
 `character <ime> abbreviation <okrajšava>` - Določanje okrajšave lika.
 
+`character <ime> height <višina>` - Uredi velikost lika. Določa velikost glede na višino okna; vrednost 1 pomeni lik točno višine okna.
+
+`character <ime> horizontalOffset <odmik>` - Uredi vodoravni odmik lika od normalne pozicije. Vrednost v pikslih.
+
+`character <ime> verticalOffset <odmik>` - Uredi navpični odmik lika od normalne pozicije. Vrednost v pikslih.
+
 **Parametri**
 
 * **ime** - _obvezno_. Ime lika.
 * **ime razpoloženja** - _neobvezno_. Ime razpoloženja. Če ni podano, podana pa je pot do slike, bo ustvarjeno "default" razpoloženje.
 * **pot** - _neobvezno_. Relativna pot do slike za željeno razpoloženje. Če ni podana, ne bo ustvarjeno nobeno razpoloženje/slika.
 * **okrajšava** - _obvezno_. Željena okrajšava za lik.
+* **višina** - _obvezno_. Faktor višine lika. Decimalna vrednost, večja od 0.
+* **odmik** - _obvezno_. Vrednost odmika v pikslih. Lahko je manjša od nič. Velike vrednosti lahko povzročijo, da se lik prikaže izven zaslona.
 
 ## Color
 Za dodajanje barve liku. Barva se uporablja za barvanje imena in/ali obrobe teksta, ko lik govori. Barva je podana v RGB formatu (rdeča, zelena, modra)
