@@ -35,12 +35,20 @@ Used to create a new character or edit the abbreviation of an existing character
 
 `character <name> abbreviation <abbreviation>` - Edit the abbreviation of a character.
 
+`character <name> height <heightMultiplier>` - Edit the height of a character. The value is a multiplier; a value of 1 would mean the character is the height of the screen.
+
+`character <name> horizontalOffset <offset>` - Edit the horizontal offset of a character when they are displayed. Value is in pixels.
+
+`character <name> verticalOffset <offset>` - Edit the vertical offset of a character when they are displayed. Value is in pixels.
+
 **Parameters**
 
 * **name** - _required_. The name of the character.
 * **mood name** - _optional_. The name of the character mood the following image represents. If left blank, the image will represent the 'default' mood.
 * **path** - _optional_. The path to the image of the character in the desired mood. If left blank, no moods/images will be created.
 * **abbreviation** - _required_. The abbreviation to add to the character.
+* **height** - _required_. The height multiplier of a character. A decimal value larger than 0.
+* **offset** - _required_. The offset value in pixels. A whole number, can be negative. Large values can lead to the character being rendered offscreen.
 
 ## Color
 Used to specify the color of a character. The color is used when the character speaks, for the character's name and/or the border around the character's text. The color is specified in RGB format.
