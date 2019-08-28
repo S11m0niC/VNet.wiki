@@ -1,6 +1,6 @@
-To begin, download the "VNet" folder from this repository.
+To begin, download and extract the "VNet" archive from this repository.
 
-The folder contains the executable "VNet.exe", which is the application itself. We will call the folder containing this executable the home folder.
+The extracted folder contains the executable "VNet.exe", which is the application itself. We will call the folder containing this executable the home folder.
 
 Alongside the application itself, the home folder contains several other folders:
 
