@@ -1,6 +1,6 @@
-Za začetek prenesite "VNet" mapo s tega repozitorija.
+Za začetek prenesite in razširite arhiv "VNet" s tega repozitorija.
 
-Ta mapa vsebuje datoteko "VNet.exe" - to je sama aplikacija. Mapo, ki vsebuje aplikacijo bomo v nadaljevanju klicali domača mapa.
+Razširjena mapa vsebuje datoteko "VNet.exe" - to je sama aplikacija. Mapo, ki vsebuje aplikacijo bomo v nadaljevanju klicali domača mapa.
 
 Poleg same aplikacije mapa vsebuje še druge podmape:
 
