@@ -42,13 +42,13 @@ Za brisanje ozadja/lika z zaslona.
 
 **Struktura:**
 
-`clear background [additional parameters]` - odstrani ozadje.
+`clear background [dodatni parametri]` - odstrani ozadje.
 
-`clear [additional parameters]` - odstrani vse like.
+`clear [dodatni parametri]` - odstrani vse like.
 
-`clear <položaj> [additional parameters]` - odstrani lik na določenem položaju.
+`clear <položaj> [dodatni parametri]` - odstrani lik na določenem položaju.
 
-`clear <ime lika> [additional parameters]` - odstrani lik z določenim imenom.
+`clear <ime lika> [dodatni parametri]` - odstrani lik z določenim imenom.
 
 **Parametri**
 
